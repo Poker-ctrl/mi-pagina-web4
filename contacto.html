@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="css/style.css">
+    <title>Pixworld</title>
+</head>
+<body>
+    <header>
+        <h1>Pixworld</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Historia</a>
+            <a href="Noticias.html">Noticias</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="nosotros.html">Acerca de</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+            
+        <section class="formulario-contenedor bg-black bg-opacity-75 text-white border border-4 border-warning rounded-0 shadow-lg p-5">
+
+            <h2>Apoya el Proyecto y Déjanos tu Comentario</h2>
+                <form id="formApoyo" class="formulario-apoyo">
+
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Pérez" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+                <label for="telefono">Teléfono (opcional):</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej. +591 70000000">
+
+                <label for="comentario">Comentarios o sugerencias:</label>
+                <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe aquí tu mensaje..." required></textarea>
+
+                <label class="checkbox-suscripcion">
+                    <input type="checkbox" name="suscripcion" value="si">
+                    Quiero suscribirme para recibir noticias y actualizaciones sobre Pixel Art.
+                </label>
+
+                <button type="submit">Enviar</button>
+            </form>
+            
+        </section>
+    
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 Pixlworld - Autor:Daniel Emerson Condori Mamani.</p>
+    </footer>
+     <script src="script.js"></script>
+</body>
+</html>
